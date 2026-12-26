@@ -1,10 +1,15 @@
-# 2026 最新 V2Ray 搭建图文教程（小白专用）：RackNerd VPS + 一键安装脚本，15 分钟从零开始
-
++++
+date = '2026-12-26T14:55:24+08:00'
+draft = false
+title = '2026 最新 V2Ray 搭建图文教程(小白专用)：RackNerd VPS + 一键脚本，15分钟从零开始'
+tags = ["V2Ray", "VPS", "RackNerd", "科学上网"]
+categories = ["tech"]
++++
 > 这是一篇写给**零基础小白**的 V2Ray 搭建教程。从购买 VPS、连接服务器，到一条命令装好 V2Ray、手机电脑都能用，每一步都有图、每一句话都告诉你该点哪里、该敲什么。
 >
 > 全程大约 **15 分钟**，只需要一台电脑（或手机）+ 一张能付款的卡或支付宝。老鸟请直接跳到 [第四步](#第四步一键安装-v2ray)。
 
-![V2Ray 搭建全流程](images/v2ray-flow.png)
+![V2Ray 搭建全流程](/images/v2ray-flow.png)
 
 ## 目录
 
@@ -62,7 +67,7 @@
 | 6 GB KVM VPS | 6 核 | 6 GB | 100 GB | 12 TB / 月 | **$89.99 / 年** | 小型网站 / 自建网盘等 | [🛒 购买](https://my.racknerd.com/aff.php?aff=23194&pid=955) |
 | 8 GB KVM VPS | 7 核 | 8 GB | 150 GB | 20 TB / 月 | **$119.99 / 年** | 重度使用 / 多人共享 / 跑 Docker | [🛒 购买](https://my.racknerd.com/aff.php?aff=23194&pid=956) |
 
-![RackNerd 年付套餐一览](images/racknerd-plans.png)
+![RackNerd 年付套餐一览](/images/racknerd-plans.png)
 
 > 💡 **不知道选哪个？** 只是搭 V2Ray 自己用，选最便宜的 **1 GB（$21.99/年）** 完全够用；如果预算允许、想和朋友一起用或者以后还想折腾点别的（建站、网盘），直接上 **2 GB（$35.99/年）**，省得以后再迁移。
 >
@@ -72,7 +77,7 @@
 
 **① 点击上面的"购买"链接**，会打开 RackNerd 的产品配置页（页面标题是 *Cart* 或 *Configure Server*）。
 
-![RackNerd 下单页面](images/racknerd下单页面.png)
+![RackNerd 下单页面](/images/racknerd下单页面.png)
 **② 按下面的说明填写配置：**
 
 | 页面选项 | 怎么填 | 说明                                                                                                   |
@@ -140,7 +145,7 @@ ssh root@203.0.113.42
 
 3. 接下来会发生这些事，对照图片看：
 
-![SSH 登录 VPS](images/01-ssh-login.png)
+![SSH 登录 VPS](/images/01-ssh-login.png)
 
 | 序号 | 发生了什么 | 你要做什么 |
 | --- | --- | --- |
@@ -180,7 +185,7 @@ bash <(wget -qO- -o- https://github.com/233boy/v2ray/raw/master/install.sh)
 
 正常情况下你会看到类似下面的输出：
 
-![V2Ray 一键安装成功](images/02-v2ray-install.png)
+![V2Ray 一键安装成功](/images/02-v2ray-install.png)
 
 | 序号 | 看到了什么 | 意思 |
 | --- | --- | --- |
@@ -195,7 +200,7 @@ bash <(wget -qO- -o- https://github.com/233boy/v2ray/raw/master/install.sh)
 
 以后想管理 V2Ray，只需在终端输入 `v2ray` 回车，就会打开管理面板：
 
-![V2Ray 管理面板](images/03-v2ray-panel.png)
+![V2Ray 管理面板](/images/03-v2ray-panel.png)
 
 | 序号 | 菜单项 | 用途 |
 | --- | --- | --- |
@@ -219,7 +224,7 @@ v2ray url
 
 会打印出一整段 `vmess://` 开头的链接（很长，终端会自动换行显示）。**用鼠标从 `vmess://` 开头一直选到最后一行的结尾**，然后复制（Windows Terminal 选中后按 `Ctrl + C` 或直接点鼠标右键；Xshell / Termius 等工具选中后按 `Ctrl + C` 即可）。
 
-![v2ray url 和 v2ray bbr](images/04-v2ray-url-bbr.png)
+![v2ray url 和 v2ray bbr](/images/04-v2ray-url-bbr.png)
 
 | 序号 | 操作 | 说明 |
 | --- | --- | --- |

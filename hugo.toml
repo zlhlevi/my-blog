@@ -1,4 +1,4 @@
-baseURL = 'https://leviblog.pages.dev/'
+baseURL = 'https://leviblog.z15061859209.workers.dev'
 locale = 'zh-CN'
 defaultContentLanguage = 'zh-cn'
 timeZone = 'Asia/Shanghai'
@@ -23,7 +23,7 @@ name = 'Levi'
 [params.solitude.site]
 [params.solitude.site.name]
 class = 'text'
-custom = 'NetLabNote'
+custom = 'LeviBlog'
 
 # 首页顶部的大标题和一句话介绍
 [params.solitude.hometop]
